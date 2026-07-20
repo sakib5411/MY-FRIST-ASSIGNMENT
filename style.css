@@ -1,0 +1,424 @@
+
+/*navbar start*/
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    max-width:1200px;
+    margin:auto;
+    padding:15px 20px;
+    background:aliceblue;
+    flex-wrap:wrap;
+}
+
+nav img{
+    width:140px;
+    height:auto;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+    margin:0;
+    padding:0;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:black;
+}
+
+.common-btn{
+    background:blue;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+
+/*--navbar end */
+/*--hero section start*/
+.hero{
+    position:relative;
+}
+
+.hero img{
+    width:100%;
+    height:600px;
+    object-fit:cover;
+    display:block;
+}
+
+.hero-content{
+    position:absolute;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:56px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    max-width:700px;
+    font-size:20px;
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+.common-btn-1{
+    background:blue;
+    color:white;
+    border:none;
+    border-radius:8px;
+    padding:12px 25px;
+    cursor:pointer;
+}
+
+/*hero section end*/
+
+
+/*identity section start*/
+
+.speaker{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.speaker h1{
+    margin-bottom:40px;
+}
+
+.speaker-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    border:1px solid #ddd;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card div{
+    padding:20px;
+    text-align:left;
+}
+
+.color{
+    color:blue;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+.name{
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+@media (max-width:768px){
+    .speaker-grid{
+        grid-template-columns:1fr;
+    }
+  }
+
+
+/*identity section end*/
+
+
+
+
+/*pricing section start*/
+
+
+
+
+
+
+.pricing-section{
+  --bg:#ffffff;
+  --text:#0f172a;
+  --muted:#64748b;
+  --border:#e5e7eb;
+  --pro-bg:#0b1220;
+  --pro-border:#1f2a44;
+  --accent:#2563eb;
+  --check:#16a34a;
+
+  width:100%;
+  background:var(--bg);
+  padding:60px 20px;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  box-sizing:border-box;
+}
+.pricing-section *{ box-sizing:border-box; }
+
+.pricing-section .ps-header{
+  text-align:center;
+  margin-bottom:40px;
+}
+.pricing-section .ps-header h2{
+  font-size:32px;
+  font-weight:800;
+  margin:0 0 8px;
+  color:var(--text);
+}
+.pricing-section .ps-header p{
+  color:var(--muted);
+  margin:0;
+  font-size:14px;
+}
+
+.pricing-section .ps-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  max-width:900px;
+  margin:0 auto;
+}
+
+.pricing-section .ps-card{
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:24px;
+  background:#fff;
+  display:flex;
+  flex-direction:column;
+  color:var(--text);
+}
+.pricing-section .ps-card.ps-highlight{
+  background:var(--pro-bg);
+  border-color:var(--pro-border);
+  color:#fff;
+  transform:scale(1.03);
+}
+
+.pricing-section .ps-badge{
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:10px;
+}
+.pricing-section .ps-highlight .ps-badge{ color:#93c5fd; }
+
+.pricing-section .ps-price{
+  font-size:36px;
+  font-weight:800;
+  margin:0;
+}
+.pricing-section .ps-per{
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:16px;
+}
+.pricing-section .ps-highlight .ps-per{ color:#9ca3af; }
+
+.pricing-section hr{
+  border:none;
+  border-top:1px solid var(--border);
+  margin:16px 0;
+  width:100%;
+}
+.pricing-section .ps-highlight hr{ border-top:1px solid var(--pro-border); }
+
+.pricing-section ul{
+  list-style:none;
+  padding:0;
+  margin:0 0 24px;
+  flex:1;
+}
+.pricing-section li{
+  font-size:14px;
+  padding:6px 0;
+  display:flex;
+  gap:8px;
+}
+.pricing-section li::before{
+  content:"✓";
+  color:var(--check);
+  font-weight:700;
+}
+
+.pricing-section button{
+  width:100%;
+  padding:12px;
+  border-radius:8px;
+  font-weight:600;
+  font-size:14px;
+  cursor:pointer;
+  border:1px solid var(--border);
+  background:#fff;
+  color:var(--text);
+}
+.pricing-section .ps-highlight button{
+  background:var(--accent);
+  border:none;
+  color:#fff;
+}
+
+@media(max-width:720px){
+  .pricing-section .ps-grid{ grid-template-columns:1fr; }
+  .pricing-section .ps-highlight{ transform:none; order:-1; }
+
+}
+
+
+
+/*footer start*/
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f9fafb;
+  padding: 40px 20px;
+}
+
+.container { max-width: 900px; margin: 0 auto; }
+
+/* Pricing buttons row */
+.plans-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.plan-btn {
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  color: #374151;
+}
+
+.plan-btn.pro {
+  background: #2b2ea3;
+  color: #fff;
+  border: none;
+}
+
+/* FAQ box */
+.faq-box {
+  border: 1px solid #e5e7eb;
+  background: #ede9fe;
+  border-radius: 12px;
+  padding: 48px 24px;
+}
+
+.faq-box h2 {
+  text-align: center;
+  color: #6d28d9;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.faq-subtitle {
+  text-align: center;
+  color: #7c3aed;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 32px;
+}
+
+.faq-list {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  background: #fff;
+  border: 1px solid #ddd6fe;
+  border-radius: 8px;
+  padding: 16px 20px;
+}
+
+.faq-q {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 6px;
+}
+
+.faq-a {
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/*footer end*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*pricing section end*/
+
+
+
