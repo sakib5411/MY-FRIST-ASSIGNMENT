@@ -291,97 +291,32 @@ nav ul li a{
 
 
 
-/*footer start*/
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  background: #f9fafb;
-  padding: 40px 20px;
+.footer{
+    background-color:#222;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
 }
 
-.container { max-width: 900px; margin: 0 auto; }
-
-/* Pricing buttons row */
-.plans-row {
-  display: flex;
-  justify-content: center;
-  gap: 16px;
-  margin-bottom: 40px;
-  flex-wrap: wrap;
+.footer h2{
+    margin-bottom:15px;
 }
 
-.plan-btn {
-  padding: 10px 24px;
-  border-radius: 6px;
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-  border: 1px solid #d1d5db;
-  background: #fff;
-  color: #374151;
+.footer p{
+    margin:5px 0;
 }
 
-.plan-btn.pro {
-  background: #2b2ea3;
-  color: #fff;
-  border: none;
+.footer a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
 }
 
-/* FAQ box */
-.faq-box {
-  border: 1px solid #e5e7eb;
-  background: #ede9fe;
-  border-radius: 12px;
-  padding: 48px 24px;
+.footer a:hover{
+    color:orange;
 }
 
-.faq-box h2 {
-  text-align: center;
-  color: #6d28d9;
-  font-size: 28px;
-  font-weight: 700;
-  margin-bottom: 6px;
-}
-
-.faq-subtitle {
-  text-align: center;
-  color: #7c3aed;
-  font-size: 15px;
-  font-weight: 500;
-  margin-bottom: 32px;
-}
-
-.faq-list {
-  max-width: 680px;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.faq-item {
-  background: #fff;
-  border: 1px solid #ddd6fe;
-  border-radius: 8px;
-  padding: 16px 20px;
-}
-
-.faq-q {
-  font-size: 15px;
-  font-weight: 600;
-  color: #1f2937;
-  margin-bottom: 6px;
-}
-
-.faq-a {
-  font-size: 14px;
-  color: #4b5563;
-  line-height: 1.6;
-}
-
-/*footer end*/
 
 
 
@@ -410,15 +345,6 @@ body {
 
 
 
-
-
-
-
-
-
-
-
-/*pricing section end*/
 
 
 
